@@ -4,7 +4,7 @@
 3. Third item  
 
 ***
-  ![picture](https://agropocasi.cz/wp-content/uploads/2022/02/8_pexels-gian-fabrizio-torre-3700908-768x512.jpg)
+  ![picture]()
 # Subject  
 > xxxxxxxxxxxxx  
 > xxxxxxxxxxxxx  
@@ -22,7 +22,7 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
   
-![picture](https://agropocasi.cz/wp-content/uploads/2022/06/repka.jpg) 
+![picture]() 
 
 ***
  
